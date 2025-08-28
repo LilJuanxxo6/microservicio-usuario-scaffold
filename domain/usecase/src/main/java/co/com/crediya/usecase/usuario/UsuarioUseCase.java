@@ -16,4 +16,8 @@ public class UsuarioUseCase {
     public Mono<Usuario> create(Usuario usuario) {
         return usuarioRepository.create(usuario);
     }
+
+    public Mono<Boolean> existsByDocumentoIdentidad(String documentoIdentidad) {
+        return usuarioRepository.existsByDocumentoIdentidad(documentoIdentidad);
+    }
 }

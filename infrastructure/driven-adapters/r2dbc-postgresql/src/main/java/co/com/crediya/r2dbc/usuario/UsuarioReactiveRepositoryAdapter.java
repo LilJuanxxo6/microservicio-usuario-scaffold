@@ -13,7 +13,7 @@ import java.util.UUID;
 public class UsuarioReactiveRepositoryAdapter extends ReactiveAdapterOperations<
         Usuario,
         UsuarioEntity,
-        UUID,
+        Long,
         UsuarioReactiveRepository
 > implements UsuarioRepository {
     public UsuarioReactiveRepositoryAdapter(UsuarioReactiveRepository repository, ObjectMapper mapper) {
@@ -33,5 +33,10 @@ public class UsuarioReactiveRepositoryAdapter extends ReactiveAdapterOperations<
     @Override
     public Mono<Usuario> create(Usuario usuario) {
         return super.save(usuario);
+    }
+
+    @Override
+    public Mono<Boolean> existsByDocumentoIdentidad(String documentoIdentidad) {
+        return repository.existsByDocumentoIdentidad(documentoIdentidad);
     }
 }

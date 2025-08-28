@@ -32,5 +32,5 @@ public class UsuarioEntity {
     @Column("id_rol")
     private UUID idRol;
     @Column("salario_base")
-    private Long salarioBase;
+    private Double salarioBase;
 }

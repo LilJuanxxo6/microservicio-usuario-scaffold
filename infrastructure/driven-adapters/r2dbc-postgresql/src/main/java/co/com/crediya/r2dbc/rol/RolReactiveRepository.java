@@ -1,9 +1,7 @@
 package co.com.crediya.r2dbc.rol;
 
-import co.com.crediya.model.rol.Rol;
 import org.springframework.data.repository.query.ReactiveQueryByExampleExecutor;
 import org.springframework.data.repository.reactive.ReactiveCrudRepository;
-import reactor.core.publisher.Mono;
 
 import java.util.UUID;
 

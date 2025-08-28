@@ -17,5 +17,5 @@ public class Usuario {
     private String documentoIdentidad;
     private String telefono;
     private UUID idRol;
-    private Long salarioBase;
+    private Double salarioBase;
 }
